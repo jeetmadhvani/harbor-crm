@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: logo;
+  src: url(/fonts/Zen_Maru_Gothic/ZenMaruGothic-Bold.ttf);
+}
+
+@font-face {
+  font-family: heading;
+  src: url(/fonts/Familjen_Grotesk/FamiljenGrotesk-VariableFont_wght.ttf);
+}
+
+@font-face {
+  font-family: sans;
+  src: url(/fonts/IBM_Plex_Sans/IBMPlexSans-VariableFont_wdth\,wght.ttf);
+}
+
+/* Hide scrollbar but keep scroll */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE / Edge */
+  scrollbar-width: none; /* Firefox */
+}
